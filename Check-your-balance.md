@@ -16,10 +16,10 @@
 4. Choose your derived address
 5. Scroll down and check your RIF account
 
-If you don't see your RIF balance as shown in step 5, try this:
+#### If you don't see your RIF balance as shown in step 5, try this:
 1. Click "Scan For Tokens" button
 
-If you see a "No tokens found" message, try this:
+#### If you see a "No tokens found" message, try this:
 1. Click "Add Custom Token" button
 2. Paste `0x2acc95758f8b5f583470ba265eb685a8f45fc9d5` into `Address` field
 3. Check that `Decimals` is `18` and `Token Symbol` is `RIF`
