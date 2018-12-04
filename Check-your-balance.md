@@ -11,7 +11,7 @@ In this article you're going to read about how you can get your RIF balance usin
 
 ### Using MyCrypto
 
-1. Go to [MyCrypto](http://mycrypto.com)
+1. Go to [MyCrypto web site](http://mycrypto.com) or [MyCrypto Desktop app](https://download.mycrypto.com/)
 2. Select **RSK** network
 
 ![img](https://github.com/riflabs/RIF-Token/wiki/img/Select-network.jpg)
