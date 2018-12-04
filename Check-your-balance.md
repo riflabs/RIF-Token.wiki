@@ -1,4 +1,5 @@
-## Check your RIF balance
+In this article you're going to read about how you can get your RIF balance using MyCrypto and RSK explorer.
+
 - [Using RSK explorer](#using-rsk-explorer)
 - [Using MyCrypto](#using-mycrypto)
 
